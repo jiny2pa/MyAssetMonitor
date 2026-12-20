@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04 14:50",
+  "lastUpdated": "2026-12-20 13:11",
   "dividends": [
     {
       "date": "2026-12-01",
@@ -75,6 +75,34 @@
       "date": "2026-12-02",
       "name": "ACE 미국30년국채액티브(H)",
       "amount": 22500,
+      "qty": 0,
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "name": "TIGER 미국S&P500타겟데일리커버드콜",
+      "amount": 21420,
+      "qty": 0,
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "name": "KODEX 미국10년국채액티브(H)",
+      "amount": 16500,
+      "qty": 0,
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "name": "KODEX 미국30년국채타겟커버드콜(합성 H)",
+      "amount": 80592,
+      "qty": 0,
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "name": "ACE 미국배당다우존스",
+      "amount": 2400,
       "qty": 0,
       "year": 2026
     }
@@ -239,7 +267,7 @@
       "cost": 9914708,
       "eval": 7910160,
       "qty": 1104,
-      "dividend": 2803792,
+      "dividend": 2884384,
       "currentPrice": 7165,
       "updatedAt": "12/04 11:03",
       "divYield": 7.8,
@@ -329,7 +357,7 @@
       "cost": 5045500,
       "eval": 4712500,
       "qty": 500,
-      "dividend": 193000,
+      "dividend": 209500,
       "currentPrice": 9425,
       "updatedAt": "12/04 11:03",
       "divYield": 4.03,
@@ -374,7 +402,7 @@
       "cost": 2410700,
       "eval": 2220750,
       "qty": 210,
-      "dividend": 301570,
+      "dividend": 322990,
       "currentPrice": 10575,
       "updatedAt": "12/04 11:03",
       "divYield": 11.92,
@@ -389,7 +417,7 @@
       "cost": 637249,
       "eval": 761750,
       "qty": 50,
-      "dividend": 59650,
+      "dividend": 62050,
       "currentPrice": 15235,
       "updatedAt": "12/04 11:03",
       "divYield": 3.3,
